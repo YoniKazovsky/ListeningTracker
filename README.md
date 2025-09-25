@@ -9,7 +9,7 @@ How to Run:
     pip install streamlit pandas altair
 3. Run the app (In Terminal):
     streamlit run app.py
-    ## You should see a browser window pop un after running this command
+	(You should see a browser window pop un after running this command)
 
 Dataset structure
 
